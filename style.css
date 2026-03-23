@@ -1,0 +1,100 @@
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: #fff5f0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+/* Cake container */
+.cake {
+  position: relative;
+  width: 260px;
+  height: 180px;
+  margin: 20px 0;
+}
+
+/* Layers */
+.layer {
+  position: absolute;
+  width: 100%;
+  height: 50px;
+  border-radius: 12px;
+}
+
+/* Bottom chocolate */
+.layer1 {
+  bottom: 0;
+  background: #5a2c0d;
+}
+
+/* Middle cream */
+.layer2 {
+  bottom: 50px;
+  background: #d8a46b;
+}
+
+/* Top chocolate */
+.layer3 {
+  bottom: 100px;
+  background: #3b1f0f;
+}
+
+/* Vanilla syrup drip 🍯 */
+.drip {
+  position: absolute;
+  top: 80px;
+  width: 100%;
+  height: 30px;
+  background: #fff2cc;
+  border-radius: 0 0 12px 12px;
+}
+
+/* Candle (centered perfectly) */
+.candle {
+  position: absolute;
+  width: 12px;
+  height: 40px;
+  background: #8b5a2b;
+  border-radius: 3px;
+
+  left: 50%;
+  transform: translateX(-50%);
+  top: -5px;
+}
+
+/* Flame */
+.flame {
+  position: absolute;
+  width: 12px;
+  height: 20px;
+  background: orange;
+  border-radius: 50%;
+
+  left: 50%;
+  transform: translateX(-50%);
+  top: -25px;
+
+  animation: flicker 0.6s infinite ease-in-out;
+}
+
+/* Flicker animation */
+@keyframes flicker {
+  0%, 100% { transform: translateX(-50%) scaleY(1); }
+  50% { transform: translateX(-50%) scaleY(1.2); }
+}
+
+/* Button */
+#blowBtn {
+  padding: 8px 18px;
+  font-size: 16px;
+  background: #8b5a2b;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+}
